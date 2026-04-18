@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Goulé David — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">GD</div>
+  <ul class="nav-links">
+    <li><a href="#accueil">Accueil</a></li>
+    <li><a href="#a-propos">À propos</a></li>
+    <li><a href="#travail">Travail</a></li>
+    <li><a href="#cv">CV</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="accueil">
+  <div class="hero-left">
+    <div class="hero-bg-text">GD</div>
+    <p class="hero-tag">Développeur Web · Portfolio 2024</p>
+    <h1 class="hero-name">Goulé<br/><span>David</span></h1>
+    <p class="hero-desc">Créateur d'expériences numériques percutantes.<br/>Code propre. Design intentionnel. Résultats réels.</p>
+    <a href="#a-propos" class="hero-btn">
+      Explorer
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+
+  <div class="hero-right">
+    <div class="badge">
+      <svg viewBox="0 0 100 100">
+        <defs><path id="cp" d="M50,50m-37,0a37,37,0,1,1,74,0a37,37,0,1,1,-74,0"/></defs>
+        <text fill="#e63b2e" font-size="11.5" font-family="Outfit" letter-spacing="3" font-weight="600">
+          <textPath href="#cp">GOULÉ DAVID · PORTFOLIO · 2024 · </textPath>
+        </text>
+        <circle cx="50" cy="50" r="6" fill="#e63b2e"/>
+      </svg>
+    </div>
+
+    <p class="s-label" style="margin-top:5rem;">En chiffres</p>
+    <div class="stats-grid">
+      <div class="stat-box"><div class="stat-num" data-target="2">0</div><div class="stat-label">Projets réalisés</div></div>
+      <div class="stat-box"><div class="stat-num" data-target="3">0</div><div class="stat-label">Mois de pratique</div></div>
+      <div class="stat-box"><div class="stat-num" data-target="5">0</div><div class="stat-label">Technologies</div></div>
+      <div class="stat-box"><div class="stat-num" data-target="100">0</div><div class="stat-label">% Passion</div></div>
+    </div>
+    <div class="scroll-hint"><div class="scroll-line"></div>Défiler</div>
+  </div>
+</section>
+
+<!-- À PROPOS -->
+<section id="a-propos">
+  <p class="s-label reveal">01 — À propos</p>
+  <h2 class="s-title reveal">Qui<br/>suis-je ?</h2>
+  <div class="about-layout">
+    <div class="about-text reveal">
+      <p>Je suis <strong>Goulé David</strong>, développeur web passionné, actuellement en formation sur <strong>GoMyCode</strong>. Je construis des interfaces modernes, accessibles et performantes.</p>
+      <p>Mon approche combine rigueur technique et sensibilité design. Chaque projet est une opportunité de créer quelque chose de mémorable — du code que je suis fier de montrer.</p>
+      <p>Curieux, autonome, et toujours en apprentissage.</p>
+      <div class="video-box">
+        <video controls>
+          <source src="video pour porte folio.mp4" type="video/mp4"/>
+          Votre navigateur ne supporte pas la vidéo HTML5.
+        </video>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="s-label" style="margin-bottom:1.5rem;">Compétences</p>
+      <div class="skills-wrap">
+        <div class="skill-row"><span>HTML Sémantique</span><span>Avancé</span></div>
+        <div class="skill-row"><span>CSS &amp; Animations</span><span>Avancé</span></div>
+        <div class="skill-row"><span>JavaScript ES6+</span><span>Avancé</span></div>
+        <div class="skill-row"><span>Git &amp; GitHub</span><span>Intermédiaire</span></div>
+        <div class="skill-row"><span>Node.js</span><span>Débutant</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAVAIL -->
+<section id="travail">
+  <p class="s-label reveal">02 — Travail</p>
+  <h2 class="s-title reveal">Mes<br/>projets</h2>
+  <div class="work-grid reveal">
+    <!-- Ajoutez vos projets ici. Exemple :
+    <div class="work-card">
+      <div class="wc-num">01</div>
+      <div class="wc-title">Nom du projet</div>
+      <div class="wc-desc">Description courte.</div>
+      <div class="wc-footer">
+        <span class="wc-tag">HTML · CSS</span>
+        <div class="wc-arrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </div>
+    </div>
+    -->
+    <div class="work-empty">Vos projets apparaîtront ici — ajoutez-les dans le code HTML.</div>
+  </div>
+</section>
+
+<!-- CV -->
+<section id="cv">
+  <p class="s-label reveal">03 — CV</p>
+  <h2 class="s-title reveal">Parcours</h2>
+  <table class="cv-table reveal">
+    <thead>
+      <tr>
+        <th>Période</th>
+        <th>Rôle / Formation</th>
+        <th>Lieu</th>
+        <th>Détails</th>
+      </tr>
+    </thead>
+    <tbody id="cv-body">
+      <!-- Ajoutez vos expériences ici. Exemple :
+      <tr>
+        <td>2024 — Présent</td>
+        <td>Formation Web</td>
+        <td>GoMyCode</td>
+        <td>HTML, CSS, JavaScript</td>
+      </tr>
+      -->
+    </tbody>
+  </table>
+  <div class="cv-empty reveal" id="cv-empty">Vos expériences apparaîtront ici — ajoutez-les dans le code HTML.</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="s-label reveal">04 — Contact</p>
+  <h2 class="s-title reveal">Travaillons<br/>ensemble</h2>
+  <div class="contact-layout">
+    <div class="reveal">
+      <h3 style="font-family:'Bebas Neue',sans-serif;font-size:1.8rem;margin-bottom:1rem;">Restons en contact</h3>
+      <p style="color:#888;font-size:.88rem;line-height:1.8;margin-bottom:2rem;">Disponible pour des projets freelance, des collaborations ou simplement pour discuter de code et de design.</p>
+      <a href="mailto:davidgoule7@gmail.com" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l9 6 9-6M3 8h18v12H3z"/></svg>
+        davidgoule7@gmail.com
+      </a>
+      <a href="https://github.com/gouledavid" target="_blank" class="contact-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        github.com/gouledavid
+      </a>
+    </div>
+
+    <div class="reveal">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" placeholder="Votre nom"/>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="votre@email.com"/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="sujet">Sujet</label>
+        <select id="sujet">
+          <option value="">— Sélectionner</option>
+          <option>Proposition de projet</option>
+          <option>Collaboration</option>
+          <option>Question générale</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Décrivez votre demande..."></textarea>
+      </div>
+      <button class="btn-send" onclick="handleSubmit()">
+        Envoyer
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Goulé David</div>
+  <div class="footer-links">
+    <a href="#accueil">Accueil</a>
+    <a href="#a-propos">À propos</a>
+    <a href="#travail">Travail</a>
+    <a href="#cv">CV</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div>© 2024 Goulé David — Tous droits réservés.</div>
+</footer>
+
+<script>
+  // CURSEUR
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursor-ring');
+  document.addEventListener('mousemove', e => {
+    cursor.style.left = e.clientX + 'px';
+    cursor.style.top  = e.clientY + 'px';
+    ring.style.left   = e.clientX + 'px';
+    ring.style.top    = e.clientY + 'px';
+  });
+  document.querySelectorAll('a, button').forEach(el => {
+    el.addEventListener('mouseenter', () => {
+      cursor.style.width = '20px'; cursor.style.height = '20px';
+      ring.style.width = '60px';   ring.style.height = '60px';
+    });
+    el.addEventListener('mouseleave', () => {
+      cursor.style.width = '12px'; cursor.style.height = '12px';
+      ring.style.width = '40px';   ring.style.height = '40px';
+    });
+  });
+
+  // COMPTEURS ANIMÉS
+  function animateCount(el, target, dur = 1500) {
+    let start = 0;
+    const step = target / (dur / 16);
+    const t = setInterval(() => {
+      start += step;
+      if (start >= target) { el.textContent = target; clearInterval(t); return; }
+      el.textContent = Math.floor(start);
+    }, 16);
+  }
+  const counterObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        animateCount(e.target, +e.target.dataset.target);
+        counterObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-target]').forEach(c => counterObs.observe(c));
+
+  // SCROLL REVEAL
+  const revealObs = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        revealObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(r => revealObs.observe(r));
+
+  // NAV ACTIVE
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let cur = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 120) cur = s.id; });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + cur ? 'var(--accent)' : '';
+    });
+  });
+
+  // CV EMPTY STATE
+  const cvBody = document.getElementById('cv-body');
+  const cvEmpty = document.getElementById('cv-empty');
+  if (cvBody && cvBody.rows.length > 0) cvEmpty.style.display = 'none';
+
+  // FORMULAIRE
+  function handleSubmit() {
+    const n = document.getElementById('nom').value.trim();
+    const e = document.getElementById('email').value.trim();
+    const m = document.getElementById('message').value.trim();
+    if (!n || !e || !m) { alert('Veuillez remplir tous les champs.'); return; }
+    alert(`Merci ${n} ! Message reçu. Je vous réponds bientôt.`);
+    ['nom', 'email', 'sujet', 'message'].forEach(id => document.getElementById(id).value = '');
+  }
+</script>
+
+</body>
+</html>
